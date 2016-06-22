@@ -1,6 +1,6 @@
+```
 // src/Controller/AppController.php
 
-```
 public function beforeRender(Event $event)
 {
     // ...
@@ -8,9 +8,9 @@ public function beforeRender(Event $event)
 }
 ```
 
+```
 // To customize configuration paste it at end of file config/bootstrap.php
 
-```
 Configure::write('Theme', [
     'title' => 'AdminLTE',
     'logo' => [
