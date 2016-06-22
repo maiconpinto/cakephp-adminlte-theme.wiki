@@ -1,12 +1,10 @@
-Installation
-
 You can install using composer.
 
 ```
 composer require maiconpinto/cakephp-adminlte-theme
 ```
 
-Enable Plugin
+### Enable Plugin
 
 ```
 // config/bootstrap.php
@@ -14,7 +12,7 @@ Enable Plugin
 Plugin::load('AdminLTE', ['bootstrap' => true, 'routes' => true]);
 ```
 
-Enable theme
+### Enable theme
 
 ```
 // src/Controller/AppController.php
@@ -25,7 +23,7 @@ public function beforeRender(Event $event)
 }
 ```
 
-Enable Form
+### Enable Form
 
 ```
 // src/View/AppView.php
