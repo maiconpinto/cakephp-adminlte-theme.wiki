@@ -1,4 +1,4 @@
-```
+```php
 // src/Controller/AppController.php
 
 public function beforeRender(Event $event)
@@ -8,7 +8,7 @@ public function beforeRender(Event $event)
 }
 ```
 
-```
+```php
 // To customize configuration paste it at end of file config/bootstrap.php
 
 Configure::write('Theme', [
