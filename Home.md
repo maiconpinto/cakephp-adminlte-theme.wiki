@@ -81,7 +81,7 @@ Configure::write('Theme', [
 
 Replace the files according to the image.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](http://maiconpinto.github.io/cakephp-adminlte-theme/images/dashboard.png)
 
 1. `src/Template/Element/nav-top.ctp`
 2. `src/Template/Element/aside-main-sidebar.ctp`
@@ -97,7 +97,7 @@ Remember to remove the initial PHP block and the final closing brace when copyin
 
 Added link to default page of CakePHP.
 
-![Page debug](images/page-debug.png)
+![Page debug](http://maiconpinto.github.io/cakephp-adminlte-theme/images/page-debug.png)
 
 ## [Contributing](contributing)
 
